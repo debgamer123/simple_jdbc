@@ -25,10 +25,10 @@ public class Main {
             }
             //close resources
             connection.close();
-        } catch (SQLException e) {
+        } catch (ClassNotFoundException e) {
             System.err.println("Failed to load PostgreSQL JDBC driver");
             e.printStackTrace();
-        } catch (Exception e) {
+        } catch (SQLException e) {
             throw new RuntimeException(e);
         }
 
